@@ -1,0 +1,17 @@
+{
+  "name": "AmDisCalc Maritime Pro",
+  "short_name": "AmDisCalc",
+  "description": "React maritime ammonia dispersion screening and training studio.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#e7f2f1",
+  "theme_color": "#10212a",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "64x64",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

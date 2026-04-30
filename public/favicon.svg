@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="AmDisCalc">
+  <rect width="64" height="64" rx="14" fill="#071521"/>
+  <path d="M32 8c8 11 16 22 16 34 0 9-7 16-16 16s-16-7-16-16C16 30 24 19 32 8z" fill="#42c6cf"/>
+  <path d="M32 21c5 7 9 14 9 21 0 5-4 9-9 9s-9-4-9-9c0-7 4-14 9-21z" fill="#eaf6f7"/>
+  <path d="M20 45c7 3 17 3 24 0" fill="none" stroke="#f1b84b" stroke-width="3" stroke-linecap="round"/>
+</svg>
